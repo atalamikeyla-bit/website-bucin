@@ -1,0 +1,202 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(145deg, #061a42, #12396d, #08172e);
+    font-family: Arial, sans-serif;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.main-container {
+    width: 100%;
+    max-width: 480px;
+}
+
+.page {
+    display: none;
+    animation: fadeIn 0.5s ease;
+}
+
+.page.active {
+    display: block;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.card {
+    background: rgba(5, 15, 37, 0.9);
+    border: 2px solid white;
+    border-radius: 30px;
+    padding: 30px 22px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+}
+
+h1 {
+    font-size: 25px;
+    margin-bottom: 20px;
+}
+
+h2 {
+    font-size: 20px;
+    line-height: 1.6;
+    margin: 20px 0;
+}
+
+.description {
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+.counter {
+    font-size: 28px;
+    color: #ff9bc9;
+    font-weight: bold;
+    margin-bottom: 25px;
+}
+
+.heart-area {
+    height: 230px;
+    border: 2px dotted #ff9bc9;
+    border-radius: 22px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#heartButton {
+    background: none;
+    border: none;
+    font-size: 110px;
+    cursor: pointer;
+    transition: transform 0.15s;
+}
+
+#heartButton:active {
+    transform: scale(0.8);
+}
+
+#challengeMessage {
+    margin: 20px 0;
+    color: #ffd0e5;
+}
+
+.action-button {
+    background: #d94d7c;
+    color: white;
+    border: 2px solid white;
+    border-radius: 30px;
+    padding: 13px 30px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 20px;
+    transition: 0.3s;
+}
+
+.action-button:hover {
+    background: #f36b9b;
+    transform: translateY(-2px);
+}
+
+.action-button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.hidden {
+    display: none !important;
+}
+
+.profile {
+    width: 100px;
+    height: 100px;
+    background: #e4dce8;
+    border: 3px solid white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 50px;
+    margin: 0 auto 25px;
+}
+
+.message-text {
+    font-size: 18px;
+    line-height: 1.9;
+    margin: 20px 0;
+}
+
+.special-text {
+    line-height: 1.8;
+    margin-top: 20px;
+}
+
+.love-text {
+    color: #ffacd0;
+    margin-top: 20px;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.reply-area {
+    margin-top: 25px;
+    padding-top: 20px;
+    border-top: 1px solid white;
+}
+
+.reply-area h3 {
+    margin-bottom: 15px;
+}
+
+textarea {
+    width: 100%;
+    min-height: 100px;
+    background: #10264d;
+    color: white;
+    border: 1px solid #ff9bc9;
+    border-radius: 12px;
+    padding: 12px;
+    font-family: Arial;
+    font-size: 15px;
+    resize: vertical;
+}
+
+textarea::placeholder {
+    color: #ccc;
+}
+
+@media (max-width: 480px) {
+    .card {
+        padding: 27px 18px;
+    }
+
+    h1 {
+        font-size: 22px;
+    }
+
+    .heart-area {
+        height: 200px;
+    }
+
+    #heartButton {
+        font-size: 95px;
+    }
+}
